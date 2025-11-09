@@ -1,4 +1,4 @@
-module github.com/teslamotors/vehicle-command
+module github.com/lmartorella/vehicle-command
 
 go 1.23.0
 
